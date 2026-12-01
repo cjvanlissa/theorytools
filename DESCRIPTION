@@ -1,7 +1,7 @@
 Package: theorytools
 Type: Package
 Title: FAIR Theory Construction
-Version: 0.1.3
+Version: 0.1.4
 Authors@R: c(
     person(
       given = c("Caspar", "J."),
@@ -24,7 +24,6 @@ Description: An integrated suite of tools for creating, maintaining, and reusing
 License: GPL (>= 3)
 Encoding: UTF-8
 URL: https://cjvanlissa.github.io/theorytools/
-RoxygenNote: 7.3.3
 Roxygen: list(markdown = TRUE)
 Imports:
     worcs (>= 0.1.19),
@@ -60,3 +59,4 @@ Depends:
     R (>= 3.5)
 LazyData: true
 Config/Needs/website: rmarkdown, quarto
+Config/roxygen2/version: 8.0.0
