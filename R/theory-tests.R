@@ -184,7 +184,7 @@ check_dag_consistency <- function(phenomenon, theory, direct = FALSE) {
   edges <- edges[edges$e == "->", c("v", "w"), drop = FALSE]
   names(edges) <- c("from", "to")
 
-  theory_nodes <- dagitty::names(theory)
+  theory_nodes <- names(theory)
 
   if (direct) {
     theory_edges <- dagitty::edges(theory)
